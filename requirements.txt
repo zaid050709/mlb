@@ -1,0 +1,8 @@
+pandas
+numpy
+pybaseball
+requests
+tqdm
+pyarrow
+scipy
+numba

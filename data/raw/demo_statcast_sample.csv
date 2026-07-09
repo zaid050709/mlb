@@ -1,0 +1,11 @@
+GameID,inning,top_bottom,batter,events
+1,1,top,1001,single
+1,1,top,1002,double
+1,1,top,1003,home_run
+1,1,top,1004,walk
+1,1,top,1005,strikeout
+1,2,top,1001,groundout
+1,2,top,1002,single
+1,2,top,1003,flyout
+1,2,top,1004,double
+1,2,top,1005,home_run

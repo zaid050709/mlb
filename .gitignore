@@ -1,0 +1,10 @@
+# Ignore large data files and environment
+/data/raw/
+/data/processed/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep the small demo CSV committed
+!data/raw/demo_statcast_sample.csv
